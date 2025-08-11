@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TFT 증강 선택기</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎲 TFT 증강 선택기</h1>
+            <p>증강 3개 중 하나를 선택하면 구글에서 검색됩니다!</p>
+        </header>
+        
+        <div class="augment-container">
+            <div id="augment1" class="augment-card">
+                <div class="augment-content">
+                    <h3>증강 1</h3>
+                    <p>증강을 선택하세요</p>
+                </div>
+            </div>
+            
+            <div id="augment2" class="augment-card">
+                <div class="augment-content">
+                    <h3>증강 2</h3>
+                    <p>증강을 선택하세요</p>
+                </div>
+            </div>
+            
+            <div id="augment3" class="augment-card">
+                <div class="augment-content">
+                    <h3>증강 3</h3>
+                    <p>증강을 선택하세요</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <button id="newAugments" class="btn primary">새로운 증강 3개</button>
+            <button id="resetSelection" class="btn secondary">선택 초기화</button>
+        </div>
+        
+        <div id="searchResult" class="search-result hidden">
+            <h3>선택된 증강: <span id="selectedAugment"></span></h3>
+            <div class="iframe-container">
+                <iframe id="googleSearch" src="" frameborder="0"></iframe>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html> 
